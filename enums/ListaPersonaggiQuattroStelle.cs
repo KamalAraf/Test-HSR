@@ -2,6 +2,28 @@
 {
     public enum ListaPersonaggiQuattroStelle
     {
-
+        Arlan,
+        Asta,
+        DanHeng,
+        Gallagher,
+        Guinaifen,
+        Hanya,
+        Herta,
+        Hook,
+        Luka,
+        Lynx,
+        March7thPreservation,
+        March7thTheHunt,
+        Misha,
+        Moze,
+        Natasha,
+        Pela,
+        Qingque,
+        Sampo,
+        Serval,
+        Sushang,
+        Tinqyun,
+        Xueyi,
+        Yukong
     }
 }
