@@ -1,4 +1,6 @@
-﻿namespace Test_HSR
+﻿using Test_HSR.enums;
+
+namespace Test_HSR
 {
     internal class Program
     {
