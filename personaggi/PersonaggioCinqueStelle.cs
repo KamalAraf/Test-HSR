@@ -7,7 +7,7 @@ using Test_HSR.enums;
 
 namespace Test_HSR.personaggi
 {
-    internal class PersonaggioCinqueStelle
+    public abstract class PersonaggioCinqueStelle : Personaggio
     {
     }
 }
